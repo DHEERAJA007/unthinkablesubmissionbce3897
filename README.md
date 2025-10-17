@@ -339,9 +339,6 @@ This project addresses the following evaluation focus areas:
 - **CI/CD**: Automated deployment pipeline
 - **Security**: Enhanced security measures
 
-## 📄 License
-
-This project is for educational purposes. Please ensure compliance with medical regulations and OpenAI's usage policies in any production deployment.
 
 ## 🤝 Contributing
 
@@ -362,4 +359,3 @@ For issues, questions, or contributions, please:
 
 ---
 
-**Remember: This is an educational tool. Always consult qualified healthcare professionals for medical advice, diagnosis, or treatment.**
